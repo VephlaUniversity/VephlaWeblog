@@ -268,7 +268,7 @@ const ProjectManagerInterviewQuestionsArticle = () => {
         </p>
         <div className="bg-gray-900 p-2 rounded-lg mb-6 border border-gray-700">
           <img
-            src="/Vgroup project manager interview questions 2 NEW.png"
+            src="/Vgroup project manager interview questions 2 NEW.png?v=20261201"
             alt="STAR method diagram showing Situation, Task, Action, and Result."
             className="w-full h-auto rounded"
             loading="lazy"
@@ -1748,7 +1748,7 @@ const ProjectManagerInterviewQuestionsArticle = () => {
         </p>
         <div className="bg-gray-900 p-2 rounded-lg mb-6 border border-gray-700">
           <img
-            src="/Vgroup project manager interview questions 4 NEW.png"
+            src="/Vgroup project manager interview questions 4 NEW.png?v=20261201"
             alt="Interview checklist covering confidence, active listening, taking time to answer, asking about next steps, and sending a thank-you note."
             className="w-full h-auto rounded"
             loading="lazy"
